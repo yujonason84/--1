@@ -928,7 +928,7 @@
 
       tbody.innerHTML = filtered.map(r => `
         <tr>
-          <td style="color:var(--text-muted);">${escapeHtml(r.timestamp)}</td>
+          <td style="color:var(--text-muted);">${escapeHtml(formatTimestamp(r.timestamp))}</td>
           <td style="font-weight:700;">${escapeHtml(r.name || '匿名家長')}</td>
           <td>${escapeHtml(r.role || '其他')}</td>
           <td class="text-center">${getStageScore(r, 1)}</td>
